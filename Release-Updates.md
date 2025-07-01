@@ -1,0 +1,16 @@
+[ 6/23/25 - Version 1.3.0 ]:
+* Update loader to have total coupons available count, progress bar, and "stop clipping" button
+* Update logo/icon
+
+[ 4/16/25 - Version 1.2.1 ]:
+* Bug fixes:
+  * Update manifest to allow added websites
+  * When closing the page too early while coupons are clipping some already clipped coupons show as not clipped
+
+[ 4/15/25 - Version 1.2.0 ]:
+* Added support for more Albertsons-owned affiliated stores including: Acme, Andronico's, Balducci's, Carrs, Haggen, Jewel-Osco, Kings Food Markets, Pavilions, Randalls, Shaw's, Star Market, and Tom Thumb
+* New feature: save last selected store as default selected
+
+[ 4/14/25 - Version 1.1.0 ]:
+* Around Thursday, 4/10/25, it seems the Albertons' developers blocked the old way of clipping coupons through a simple script. I've updated the logic to work around this
+* New feature: show a live count while the coupons are being clipped
