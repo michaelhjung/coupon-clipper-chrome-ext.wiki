@@ -1,3 +1,20 @@
 # Coupon Clipper Wiki
 
 ## [» Release Notes «](https://github.com/michaelhjung/coupon-clipper-chrome-ext/wiki/Release-Notes)
+
+Currently Supported Websites:
+• Acme
+• Albertsons
+• Andronico's
+• Balducci's
+• Carrs
+• Haggen
+• Jewel-Osco
+• Kings Food Markets
+• Pavilions
+• Randalls
+• Safeway
+• Shaw's
+• Star Market
+• Tom Thumb
+• Vons
