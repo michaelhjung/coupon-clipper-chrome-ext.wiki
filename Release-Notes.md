@@ -1,3 +1,6 @@
+[8/1/25 UPDATE - Version 1.3.1]:
+* Updated coupon page URLs as some Albertsons Co websites have changed them
+
 [ 6/23/25 - Version 1.3.0 ]:
 * Update loader to have total coupons available count, progress bar, and "stop clipping" button
 * Update logo/icon
