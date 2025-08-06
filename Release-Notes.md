@@ -1,3 +1,6 @@
+[ 8/5/25 UPDATE - Version 1.3.2 ]:
+* Further bug fixes as I think they changed some backend API logic for some of their websites
+
 [ 8/1/25 UPDATE - Version 1.3.1 ]:
 * Updated coupon page URLs as some Albertsons Co websites have changed them
 
