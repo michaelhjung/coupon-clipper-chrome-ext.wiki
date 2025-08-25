@@ -1,3 +1,9 @@
+[ 8/24/25 UPDATE - Version 1.3.4 ]: 
+* Bug fix - clipping on starmarket.com wasn't working
+
+[ 8/6/25 UPDATE - Version 1.3.3 ]:
+* Improve icon image quality
+
 [ 8/5/25 UPDATE - Version 1.3.2 ]:
 * Further bug fixes as I think they changed some backend API logic for some of their websites
 
