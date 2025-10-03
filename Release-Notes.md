@@ -1,3 +1,6 @@
+[ 10/2/25 UPDATE - Version 1.4.0 ]: 
+* Added support for Raley's!
+
 [ 8/24/25 UPDATE - Version 1.3.4 ]: 
 * Bug fix - clipping on starmarket.com wasn't working
 
