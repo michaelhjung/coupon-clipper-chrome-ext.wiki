@@ -12,6 +12,7 @@ Currently Supported Websites:
 * Jewel-Osco
 * Kings Food Markets
 * Pavilions
+* Raley's
 * Randalls
 * Safeway
 * Shaw's
