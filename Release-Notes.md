@@ -1,3 +1,6 @@
+[ 10/4/25 UPDATE - Version 1.4.1 ]: 
+* Decrease max attempts for Raley's load logic, remove unnecessary error when not on exact coupon page since the coupon page URL changes frequently
+
 [ 10/2/25 UPDATE - Version 1.4.0 ]: 
 * Added support for Raley's!
 
