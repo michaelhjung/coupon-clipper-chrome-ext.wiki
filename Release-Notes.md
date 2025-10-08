@@ -1,4 +1,4 @@
-[ 10/4/25 UPDATE - Version 1.4.2 ]: 
+[ 10/8/25 UPDATE - Version 1.4.2 ]: 
 * Removing support for Raley's as it breaks logic for clipping on other websites
 
 [ 10/4/25 UPDATE - Version 1.4.1 ]: 
