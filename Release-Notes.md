@@ -1,3 +1,6 @@
+[ 10/13/25 UPDATE - Version 1.4.3 ]: 
+* Added back Raley's, as the issues were found to be due to Albertsons and the San Diego "Grocery Pricing Transparency Ordinance" - not related to the chrome extension software
+
 [ 10/8/25 UPDATE - Version 1.4.2 ]: 
 * Removing support for Raley's as it breaks logic for clipping on other websites
 
