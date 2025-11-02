@@ -1,5 +1,8 @@
+[ 11/2/25 UPDATE - Version 1.4.5 ]:
+* Added console logs for better debugging
+
 [ 10/16/25 UPDATE - Version 1.4.4 ]:
-* Found that some stores used a different format in their offer details to show coupon metadata. Updated the logic for grabbing this data and added fallbacks.
+* Found that some stores used a different format in their offer details to show coupon metadata. Updated the logic for grabbing this data and added fallbacks
 
 [ 10/13/25 UPDATE - Version 1.4.3 ]: 
 * Added back Raley's, as the issues were found to be due to Albertsons and the San Diego "Grocery Pricing Transparency Ordinance" - not related to the chrome extension software
