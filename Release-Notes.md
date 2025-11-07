@@ -1,3 +1,6 @@
+[ 11/6/25 UPDATE - Version 1.4.6 ]:
+* Bug fix - updated logic for grabbing storeId as sometimes they were coming back as undefined/null for some users
+
 [ 11/2/25 UPDATE - Version 1.4.5 ]:
 * Added console logs for better debugging
 
