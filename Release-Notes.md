@@ -1,3 +1,7 @@
+[ 11/6/25 UPDATE - Version 1.5.0 ]:
+* Added feature - keep a history count of all coupons clipped via the extension
+* Added feature - manually adjust rate limiting
+
 [ 11/6/25 UPDATE - Version 1.4.6 ]:
 * Bug fix - updated logic for grabbing storeId as sometimes they were coming back as undefined/null for some users
 
