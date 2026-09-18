@@ -1,3 +1,20 @@
+[ 9/18/26 UPDATE - Version 2.0.0 ]:
+
+Major rewrite of the extension under the hood. Your clipped-coupon history and settings from 1.5.x carry over automatically.
+
+* Added support for CVS ExtraCare!
+* New feature - Auto-clip (off by default, turn it on in Settings): when you open a supported store's coupon page while signed in, the extension clips everything for you automatically. Runs at most once every 30 minutes per store
+* New feature - Adaptive backoff: automatically slows down when a store starts rate limiting, then speeds back up. Your rate-limit setting is now the starting point / fastest speed
+* New feature - Estimated savings total (dollar-off coupons only) alongside the clipped-coupon count
+* New feature - Totals sync across devices via your Chrome profile (can be turned off in Settings)
+* New feature - "Count" and "Load All" buttons in the popup to see how many coupons are available without clipping
+* New feature - Progress is shown on the page, in the tab title, and on the toolbar icon badge; auto-clip sends a notification when it finishes
+* New feature - Dedicated Settings page (right-click the extension icon → Options)
+* Improvement - Clipping is now handled by a background worker, so closing the popup no longer interrupts a run
+* Improvement - Re-running Clip All never double-counts coupons that were already clipped
+* Bug fix - Some "Spend $X, get $Y off" coupons were being valued at $X instead of $Y
+* Bug fix - Opening a second tab on the same store during an auto-clip no longer starts a duplicate run
+
 [ 11/6/25 UPDATE - Version 1.5.0 ]:
 * Added feature - keep a history count of all coupons clipped via the extension
 * Added feature - manually adjust rate limiting
