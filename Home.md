@@ -8,6 +8,7 @@ Currently Supported Websites:
 * Andronico's
 * Balducci's
 * Carrs
+* CVS
 * Haggen
 * Jewel-Osco
 * Kings Food Markets
